@@ -16,6 +16,18 @@ Versión actual: **Core 2026.11.27 «Fitz Roy»**.
 3. Arranca en modo live y abre el instalador.
 4. Lee la [política de la comunidad](/wiki/policy/) antes de pedir ayuda.
 
+## Si la instalación falla
+
+Si el instalador se detiene con un error, en el **Escritorio** de la sesión live encontrarás el archivo **`archlatam-install.log`**. Contiene el registro de la instalación y nos permite ver qué falló.
+
+1. No apagues el equipo todavía: copia el archivo `archlatam-install.log` a un USB o súbelo desde la sesión live.
+2. Abre un [issue en el repositorio de soporte](https://github.com/archlatam/support/issues/new/choose) y adjunta el archivo.
+3. Cuéntanos tu versión de Core (por ejemplo `2026.11.27`), si usas UEFI o BIOS, el gestor de arranque elegido (Limine o GRUB) y tu hardware.
+
+:::caution[Revisa el log antes de publicarlo]
+Los issues son públicos. Abre el archivo y verifica que no incluya contraseñas, claves ni datos personales (consulta la [política de la comunidad](/wiki/policy/)).
+:::
+
 ## Idiomas de la wiki
 
 La wiki está en español, inglés y portugués de Brasil. El español es la fuente principal; las otras versiones las mantiene la comunidad.
