@@ -26,22 +26,41 @@ You need administrator privileges to view it, because `/boot` is only readable b
 sudo cat /boot/limine.conf
 ```
 
-Its structure looks like this (simplified example; yours will have its own values):
+The installer creates this file with the general part of the menu: timeout, name and colors (Tokyo Night palette), and remembering the last chosen entry. It looks like this (abridged):
 
 ```
 timeout: 5
+default_entry: 2
+interface_branding: Core Bootloader
+interface_branding_color: 9ece6a
+hash_mismatch_panic: no
+remember_last_entry: yes
 
-/Core Linux
-protocol: linux
-path: boot():/vmlinuz-linux
-cmdline: root=UUID=XXXX rw quiet
-module_path: boot():/initramfs-linux.img
+term_background: 1a1b26
+backdrop: 1a1b26
+term_foreground: c0caf5
+# ... color palette Tokyo Night ...
+
+comment: machine-id=XXXXXXXX
 ```
 
 - `timeout`: seconds before the default entry boots.
-- A line starting with `/` is a menu entry.
-- `protocol`, `path`, `cmdline` and `module_path` say how to load the kernel, its parameters and the initramfs.
-- An entry starting with `//` is a sub-entry shown inside another one (for example, to group advanced options or snapshots).
+- `default_entry`: the entry selected by default.
+- `interface_branding` and `term_*`: the menu's name and colors.
+- `remember_last_entry`: remembers the last entry you chose.
+- A line starting with `/` is a menu entry; with `//` it is a sub-entry inside another one.
+
+If the installer detects other systems (for example Windows), it appends an **Other systems and bootloaders** group with one sub-entry per system, started through *chainloading*.
+
+### Kernel entries and parameters
+
+The entries for Core Linux and its snapshots are maintained by the Limine tools, not written by hand. Kernel parameters and menu order live in `/etc/default/limine`:
+
+```bash
+sudo cat /etc/default/limine
+```
+
+There, `KERNEL_CMDLINE` sets the kernel parameters and `BOOT_ORDER` the order of the entries (normal kernel, `lts`, `fallback` and **Snapshots**). If you change something, regenerate the entries with `sudo limine-mkinitcpio`.
 
 More details in the [Limine configuration documentation](https://github.com/limine-bootloader/limine/blob/trunk/CONFIG.md).
 
@@ -67,6 +86,6 @@ If the system uses Btrfs with snapshots and an update or a change leaves it unst
 2. Choose the snapshots entry and select the most recent one that worked.
 3. Boot and check that everything is fine before restoring that state.
 
-With GRUB, snapshots appear in a submenu through [`grub-btrfs`](https://archlinux.org/packages/extra/any/grub-btrfs/). With Limine they are shown as menu sub-entries.
+With GRUB, snapshots appear in a submenu through [`grub-btrfs`](https://archlinux.org/packages/extra/any/grub-btrfs/). With Limine, snapshots are shown in the **Snapshots** group of the menu.
 
 More information: [Snapper on the ArchWiki](https://wiki.archlinux.org/title/Snapper).
