@@ -1122,3 +1122,30 @@ figcaption {
   border-radius: 999px;
   white-space: nowrap;
 }
+
+/* ---------- Selector de idioma ---------- */
+.lang-btn {
+  height: 36px;
+  min-width: 42px;
+  padding: 0 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.lang-btn:hover {
+  background: rgb(255 255 255 / 0.04);
+  border-color: rgb(255 255 255 / 0.22);
+}
+
+@media (max-width: 480px) {
+  .lang-btn { height: 34px; min-width: 38px; padding: 0 0.6rem; }
+}

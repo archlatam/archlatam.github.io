@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="base.css?v=20261127a">
+  <link rel="stylesheet" href="base.css?v=20261127b">
 </head>
 <body>
   <header class="top-bar" id="bar">
@@ -26,17 +26,18 @@
 
       <nav class="nav">
         <a href="#core">Core</a>
-        <a href="#features">Características</a>
-        <a href="#shots">Capturas</a>
-        <a href="#download">Descargar</a>
+        <a href="#features" data-i18n="k001">Características</a>
+        <a href="#shots" data-i18n="k002">Capturas</a>
+        <a href="#download" data-i18n="k003">Descargar</a>
         <a href="#beta">Pre-release</a>
-        <a href="#community">Comunidad</a>
-        <a href="#support">Soporte</a>
+        <a href="#community" data-i18n="k004">Comunidad</a>
+        <a href="#support" data-i18n="k005">Soporte</a>
       </nav>
 
       <div class="actions">
+        <button class="lang-btn" id="lang" type="button" aria-label="Cambiar idioma / Change language" title="Español / English">EN</button>
         <a class="btn ghost" href="https://github.com/archlatam" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn primary" href="#download">Descargar ISO</a>
+        <a class="btn primary" href="#download" data-i18n="k006">Descargar ISO</a>
       </div>
     </div>
   </header>
@@ -65,30 +66,30 @@
             <div class="term-path">~/archlatam</div>
             <div class="term-line">
               <span class="term-prompt">❯</span>
-              <span class="term-typed" id="typed">Core Linux Latinoamérica. Listo para usar.</span><span class="term-cursor"></span>
+              <span class="term-typed" id="typed" data-i18n="k007">Core Linux Latinoamérica. Listo para usar.</span><span class="term-cursor"></span>
             </div>
           </div>
         </div>
 
-        <h1>
+        <h1 data-i18n="k008">
           Core Linux Latinoamérica.<br>
           <span class="accent">Listo para usar.</span>
         </h1>
 
-        <p class="lead">
+        <p class="lead" data-i18n="k009">
           ArchLatam es la comunidad de Arch Linux en español, portugués y más.
           Core Linux trae Arch rolling, KDE Plasma, Gnome y snapshots desde el primer arranque.
         </p>
 
         <div class="hero-cta">
-          <a class="btn primary large" href="#download">Descargar Core ISO</a>
-          <a class="btn ghost large" href="#features">Ver características</a>
+          <a class="btn primary large" href="#download" data-i18n="k010">Descargar Core ISO</a>
+          <a class="btn ghost large" href="#features" data-i18n="k011">Ver características</a>
         </div>
 
         <ul class="features-mini">
-          <li><span class="icon">▣</span> Basado en Arch Linux</li>
-          <li><span class="icon">◉</span> KDE Plasma y Gnome</li>
-          <li><span class="icon">✓</span> Comunidad en español</li>
+          <li data-i18n="k012"><span class="icon">▣</span> Basado en Arch Linux</li>
+          <li data-i18n="k013"><span class="icon">◉</span> KDE Plasma y Gnome</li>
+          <li data-i18n="k014"><span class="icon">✓</span> Comunidad en español</li>
         </ul>
       </div>
 
@@ -115,8 +116,8 @@
     <section class="section" id="core">
       <div class="wrap">
         <div class="section-label">01 · Core Linux</div>
-        <h2>Arch de verdad.<br><span class="muted">Sin reinventar la rueda.</span></h2>
-        <p class="section-lead">
+        <h2 data-i18n="k015">Arch de verdad.<br><span class="muted">Sin reinventar la rueda.</span></h2>
+        <p class="section-lead" data-i18n="k016">
           Core es una ISO de Arch Linux preparada por la comunidad ArchLatam y al mundo:
           instalador Calamares, escritorio KDE Plasma, Gnome y soporte de snapshots
           para que puedas empezar a trabajar en minutos.
@@ -126,17 +127,17 @@
           <article class="card">
             <div class="card-num">01</div>
             <h3>Rolling release</h3>
-            <p>Paquetes oficiales de Arch. Siempre actualizado con <code>pacman -Syu</code>.</p>
+            <p data-i18n="k017">Paquetes oficiales de Arch. Siempre actualizado con <code>pacman -Syu</code>.</p>
           </article>
           <article class="card">
             <div class="card-num">02</div>
             <h3>KDE Plasma</h3>
-            <p>Escritorio moderno, estable y familiar. Ideal para quien viene de Windows.</p>
+            <p data-i18n="k018">Escritorio moderno, estable y familiar. Ideal para quien viene de Windows.</p>
           </article>
           <article class="card">
             <div class="card-num">03</div>
             <h3>Snapshots</h3>
-            <p>Puntos de restauración del sistema. Si algo falla, vuelves atrás en segundos.</p>
+            <p data-i18n="k019">Puntos de restauración del sistema. Si algo falla, vuelves atrás en segundos.</p>
           </article>
         </div>
       </div>
@@ -145,25 +146,25 @@
     <!-- FEATURES -->
     <section class="section alt" id="features">
       <div class="wrap">
-        <div class="section-label">02 · Características</div>
-        <h2>Lo que trae Core Linux de serie.</h2>
+        <div class="section-label" data-i18n="k020">02 · Características</div>
+        <h2 data-i18n="k021">Lo que trae Core Linux de serie.</h2>
 
         <div class="use-grid">
           <div class="use">
-            <h3>Instalador gráfico</h3>
-            <p>Calamares guiado. Particiones, usuario, idioma y arranque sin tocar la terminal si no quieres.</p>
+            <h3 data-i18n="k022">Instalador gráfico</h3>
+            <p data-i18n="k023">Calamares guiado. Particiones, usuario, idioma y arranque sin tocar la terminal si no quieres.</p>
           </div>
           <div class="use">
-            <h3>Repositorios Arch</h3>
-            <p>Acceso completo a los repos oficiales y al AUR. Misma base que un Arch puro.</p>
+            <h3 data-i18n="k024">Repositorios Arch</h3>
+            <p data-i18n="k025">Acceso completo a los repos oficiales y al AUR. Misma base que un Arch puro.</p>
           </div>
           <div class="use">
-            <h3>Pensado para todo el mundo</h3>
-            <p>Comunidad, documentación y soporte en español, Ingles y portugués. Zona horaria y teclados locales.</p>
+            <h3 data-i18n="k026">Pensado para todo el mundo</h3>
+            <p data-i18n="k027">Comunidad, documentación y soporte en español, Ingles y portugués. Zona horaria y teclados locales.</p>
           </div>
           <div class="use">
-            <h3>App de bienvenida</h3>
-            <p>Al arrancar la ISO live, una ventana clara para instalar o seguir explorando el sistema.</p>
+            <h3 data-i18n="k028">App de bienvenida</h3>
+            <p data-i18n="k029">Al arrancar la ISO live, una ventana clara para instalar o seguir explorando el sistema.</p>
           </div>
         </div>
       </div>
@@ -172,9 +173,9 @@
     <!-- CAPTURAS -->
     <section class="section" id="shots">
       <div class="wrap">
-        <div class="section-label">03 · Capturas</div>
-        <h2>Así se ve Core Linux en el escritorio.</h2>
-        <p class="section-lead">
+        <div class="section-label" data-i18n="k030">03 · Capturas</div>
+        <h2 data-i18n="k031">Así se ve Core Linux en el escritorio.</h2>
+        <p class="section-lead" data-i18n="k032">
           KDE Plasma listo para trabajar.
         </p>
 
@@ -183,14 +184,14 @@
             <div class="shot-frame">
               <div class="shot-chrome">
                 <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-                <span class="shot-title">Escritorio · Plasma</span>
+                <span class="shot-title" data-i18n="k033">Escritorio · Plasma</span>
               </div>
               <div class="shot-canvas">
-                <img src="media/desktop.png" alt="Escritorio de Core Linux con KDE Plasma"
+                <img src="media/desktop.png" alt="Escritorio de Core Linux con KDE Plasma" data-i18n-alt="a01"
                      width="1920" height="1080" loading="lazy" decoding="async">
               </div>
             </div>
-            <figcaption>Escritorio principal con panel y dock</figcaption>
+            <figcaption data-i18n="k034">Escritorio principal con panel y dock</figcaption>
           </figure>
 
           <!--
@@ -256,30 +257,30 @@
     <!-- DOWNLOAD -->
     <section class="section" id="download">
       <div class="wrap">
-        <div class="section-label">04 · Descargas</div>
-        <h2>Descarga Core Linux «Fitz Roy»</h2>
-        <p class="section-lead">
+        <div class="section-label" data-i18n="k035">04 · Descargas</div>
+        <h2 data-i18n="k036">Descarga Core Linux «Fitz Roy»</h2>
+        <p class="section-lead" data-i18n="k037">
           Última ISO publicada, compilada el 27 de noviembre de 2026. Después de bajarla, verifica el checksum y grábala en un USB.
         </p>
 
         <div class="dl-grid">
           <!-- ISO principal -->
           <div class="download-card featured">
-            <div class="download-badge">Recomendado</div>
+            <div class="download-badge" data-i18n="k038">Recomendado</div>
             <div class="download-info">
               <div class="download-name">Core-2026.11.27-x86_64.iso</div>
-              <div class="download-meta">x86_64 · KDE Plasma · Rolling · Live + instalador</div>
+              <div class="download-meta" data-i18n="k039">x86_64 · KDE Plasma · Rolling · Live + instalador</div>
               <div class="download-feats">
                 <span class="feat">Fitz Roy</span>
-                <span class="feat">Detección de NVIDIA</span>
-                <span class="feat">Drivers serie 580 y 470</span>
+                <span class="feat" data-i18n="k040">Detección de NVIDIA</span>
+                <span class="feat" data-i18n="k041">Drivers serie 580 y 470</span>
               </div>
             </div>
             <div class="download-actions">
-              <a class="btn primary" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.11.27-x86_64.iso">
+              <a class="btn primary" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.11.27-x86_64.iso" data-i18n="k006">
                 Descargar ISO
               </a>
-              <a class="btn ghost" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.11.27-x86_64.iso.sha256">
+              <a class="btn ghost" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.11.27-x86_64.iso.sha256" data-i18n="k042">
                 Archivo SHA256
               </a>
             </div>
@@ -289,10 +290,10 @@
           <div class="download-card">
             <div class="download-info">
               <div class="download-name">Checksum SHA256</div>
-              <div class="download-meta">Verifica que la ISO no esté corrupta ni alterada</div>
+              <div class="download-meta" data-i18n="k043">Verifica que la ISO no esté corrupta ni alterada</div>
             </div>
             <div class="download-actions">
-              <a class="btn ghost" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.11.27-x86_64.iso.sha256">
+              <a class="btn ghost" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.11.27-x86_64.iso.sha256" data-i18n="k044">
                 Descargar .sha256
               </a>
             </div>
@@ -301,45 +302,45 @@
 
         <!-- Verificar -->
         <div class="dl-steps">
-          <h3 class="dl-steps-title">Verificar la descarga</h3>
-          <p class="dl-steps-lead">
+          <h3 class="dl-steps-title" data-i18n="k045">Verificar la descarga</h3>
+          <p class="dl-steps-lead" data-i18n="k046">
             Guarda el archivo <code>.sha256</code> en la misma carpeta que la ISO y ejecuta:
           </p>
           <div class="code-block">
             <code>sha256sum -c Core-2026.11.27-x86_64.iso.sha256</code>
-            <button class="copy-btn" type="button" aria-label="Copiar">Copiar</button>
+            <button class="copy-btn" type="button" aria-label="Copiar" data-i18n-aria-label="a03" data-i18n="k048">Copiar</button>
           </div>
-          <p class="dl-steps-note">
+          <p class="dl-steps-note" data-i18n="k047">
             Debe mostrar <code>OK</code>. Si falla, vuelve a descargar la ISO.
           </p>
         </div>
 
         <!-- Crear USB -->
         <div class="dl-steps">
-          <h3 class="dl-steps-title">Grabar en USB</h3>
+          <h3 class="dl-steps-title" data-i18n="k049">Grabar en USB</h3>
           <div class="use-grid">
             <div class="use">
               <h3>Linux</h3>
-              <p>Con <code>dd</code> (sustituye <code>sdX</code> por tu dispositivo):</p>
+              <p data-i18n="k050">Con <code>dd</code> (sustituye <code>sdX</code> por tu dispositivo):</p>
               <div class="code-block compact">
                 <code>sudo dd if=Core-2026.11.27-x86_64.iso of=/dev/sdX bs=4M status=progress && sync</code>
               </div>
             </div>
             <div class="use">
               <h3>Windows / macOS</h3>
-              <p>Usa <strong>Ventoy</strong>, <strong>Rufus</strong> o <strong>balenaEtcher</strong>. Elige la ISO y el USB, y graba.</p>
+              <p data-i18n="k051">Usa <strong>Ventoy</strong>, <strong>Rufus</strong> o <strong>balenaEtcher</strong>. Elige la ISO y el USB, y graba.</p>
             </div>
           </div>
         </div>
 
         <!-- Requisitos -->
         <div class="dl-reqs">
-          <h3 class="dl-steps-title">Requisitos mínimos</h3>
+          <h3 class="dl-steps-title" data-i18n="k052">Requisitos mínimos</h3>
           <ul class="req-list">
-            <li><span>CPU</span> x86_64 (64 bits)</li>
-            <li><span>RAM</span> 4 GB (8 GB recomendados)</li>
-            <li><span>Disco</span> 80 GB libres</li>
-            <li><span>Boot</span> UEFI o BIOS legacy</li>
+            <li data-i18n="k053"><span>CPU</span> x86_64 (64 bits)</li>
+            <li data-i18n="k054"><span>RAM</span> 4 GB (8 GB recomendados)</li>
+            <li data-i18n="k055"><span>Disco</span> 80 GB libres</li>
+            <li data-i18n="k056"><span>Boot</span> UEFI o BIOS legacy</li>
           </ul>
         </div>
       </div>
@@ -349,18 +350,18 @@
     <section class="section alt" id="beta">
       <div class="wrap">
         <div class="section-label">05 · Pre-release</div>
-        <h2>Pre-release 1 «Pampa».<br><span class="muted">Instálala en tu equipo.</span></h2>
-        <p class="section-lead">
+        <h2 data-i18n="k057">Pre-release 1 «Pampa».<br><span class="muted">Instálala en tu equipo.</span></h2>
+        <p class="section-lead" data-i18n="k058">
           Compilación previa con las novedades que van a llegar a la ISO estable.
           Se puede instalar en una máquina real, tanto en equipos de escritorio como portátiles.
         </p>
 
-        <div class="beta-announce" role="note">
+        <div class="beta-announce" role="note" data-i18n="k059">
           <strong>Publicación oficial muy pronto.</strong>
           Estamos cerrando los últimos detalles para lanzar la ISO oficial de ArchLatam.
         </div>
 
-        <div class="beta-warning" role="note">
+        <div class="beta-warning" role="note" data-i18n="k060">
           <strong>Versión pre-release.</strong>
           Puede tener errores. Haz una copia de tus datos antes de instalar y, si encuentras un fallo, repórtalo para ayudarnos a corregirlo.
         </div>
@@ -370,11 +371,11 @@
             <div class="download-badge beta">Pre-release 1</div>
             <div class="download-info">
               <div class="download-name">Core-2026.11.16-x86_64.iso</div>
-              <div class="download-meta">x86_64 · KDE Plasma · Rolling · Live + instalador · Pampa</div>
+              <div class="download-meta" data-i18n="k061">x86_64 · KDE Plasma · Rolling · Live + instalador · Pampa</div>
             </div>
             <div class="download-actions">
-              <a class="btn primary" href="https://drive.google.com/file/d/1rB03qEG8X-ZrZro_yU57e2nkejOX3dN7/view?usp=drive_link" target="_blank" rel="noopener">Descargar ISO</a>
-              <a class="btn ghost" href="https://drive.google.com/file/d/1WbbwCRY6f2WKkujlWhFPWg7tLgsz2rVp/view?usp=drive_link" target="_blank" rel="noopener">Archivo SHA256</a>
+              <a class="btn primary" href="https://drive.google.com/file/d/1rB03qEG8X-ZrZro_yU57e2nkejOX3dN7/view?usp=drive_link" target="_blank" rel="noopener" data-i18n="k006">Descargar ISO</a>
+              <a class="btn ghost" href="https://drive.google.com/file/d/1WbbwCRY6f2WKkujlWhFPWg7tLgsz2rVp/view?usp=drive_link" target="_blank" rel="noopener" data-i18n="k042">Archivo SHA256</a>
             </div>
           </div>
         </div>
@@ -383,43 +384,43 @@
           <div class="shot-frame">
             <div class="shot-chrome">
               <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-              <span class="shot-title">Escritorio · Pre-release 1</span>
+              <span class="shot-title" data-i18n="k062">Escritorio · Pre-release 1</span>
             </div>
             <div class="shot-canvas">
-              <img src="media/beta.png" alt="Escritorio de la ISO Pre-release 1 Pampa con KDE Plasma y Dolphin"
+              <img src="media/beta.png" alt="Escritorio de la ISO Pre-release 1 Pampa con KDE Plasma y Dolphin" data-i18n-alt="a02"
                    width="1710" height="961" loading="lazy" decoding="async">
             </div>
           </div>
-          <figcaption>Así se ve Pre-release 1 «Pampa»</figcaption>
+          <figcaption data-i18n="k063">Así se ve Pre-release 1 «Pampa»</figcaption>
         </figure>
 
         <div class="dl-steps">
-          <h3 class="dl-steps-title">Verificar la descarga</h3>
-          <p class="dl-steps-lead">
+          <h3 class="dl-steps-title" data-i18n="k045">Verificar la descarga</h3>
+          <p class="dl-steps-lead" data-i18n="k046">
             Guarda el archivo <code>.sha256</code> en la misma carpeta que la ISO y ejecuta:
           </p>
           <div class="code-block compact">
             <code>sha256sum -c Core-2026.11.16-x86_64.iso.sha256</code>
           </div>
-          <p class="dl-steps-note">
+          <p class="dl-steps-note" data-i18n="k047">
             Debe mostrar <code>OK</code>. Si falla, vuelve a descargar la ISO.
           </p>
         </div>
 
         <div class="dl-steps">
-          <h3 class="dl-steps-title">Qué esperar de esta versión</h3>
+          <h3 class="dl-steps-title" data-i18n="k064">Qué esperar de esta versión</h3>
           <div class="use-grid">
             <div class="use">
-              <h3>Novedades en prueba</h3>
-              <p>Cambios del instalador, temas y paquetes nuevos que van a llegar a la ISO oficial.</p>
+              <h3 data-i18n="k065">Novedades en prueba</h3>
+              <p data-i18n="k066">Cambios del instalador, temas y paquetes nuevos que van a llegar a la ISO oficial.</p>
             </div>
             <div class="use">
-              <h3>Posibles fallos</h3>
-              <p>Al ser una versión previa, algo puede fallar. Si algo no funciona, usa la ISO estable de Core.</p>
+              <h3 data-i18n="k067">Posibles fallos</h3>
+              <p data-i18n="k068">Al ser una versión previa, algo puede fallar. Si algo no funciona, usa la ISO estable de Core.</p>
             </div>
             <div class="use">
-              <h3>Tu opinión cuenta</h3>
-              <p>Reporta errores y cuéntanos tu experiencia en nuestro <a class="card-link" href="https://discord.gg/4r8AmxSB2B" target="_blank" rel="noopener">Discord</a>, e indica que es la Pre-release 1.</p>
+              <h3 data-i18n="k069">Tu opinión cuenta</h3>
+              <p data-i18n="k070">Reporta errores y cuéntanos tu experiencia en nuestro <a class="card-link" href="https://discord.gg/4r8AmxSB2B" target="_blank" rel="noopener">Discord</a>, e indica que es la Pre-release 1.</p>
             </div>
           </div>
         </div>
@@ -429,9 +430,9 @@
     <!-- COMMUNITY -->
     <section class="section" id="community">
       <div class="wrap">
-        <div class="section-label">06 · Comunidad</div>
-        <h2>ArchLatam es más que una ISO.</h2>
-        <p class="section-lead">
+        <div class="section-label" data-i18n="k071">06 · Comunidad</div>
+        <h2 data-i18n="k072">ArchLatam es más que una ISO.</h2>
+        <p class="section-lead" data-i18n="k073">
           Foros, guías, chat y gente que usa Arch en Latinoamérica.
           Si te gusta Arch, este es tu espacio.
         </p>
@@ -440,20 +441,20 @@
           <article class="card">
             <div class="card-num">Docs</div>
             <h3>Youtube</h3>
-            <p>Guías de instalación y configuración en español.</p>
-            <a class="card-link" href="https://youtu.be/-Lv5O8254Cg?si=lgnehmZoI24AiuMF">Ir a la wiki →</a>
+            <p data-i18n="k074">Guías de instalación y configuración en español.</p>
+            <a class="card-link" href="https://youtu.be/-Lv5O8254Cg?si=lgnehmZoI24AiuMF" data-i18n="k075">Ir a la wiki →</a>
           </article>
           <article class="card">
             <div class="card-num">Code</div>
             <h3>discord</h3>
-            <p>Código, issues y contribuciones de la comunidad.</p>
-            <a class="card-link" href="https://discord.gg/4r8AmxSB2B" target="_blank" rel="noopener">Ver repositorios →</a>
+            <p data-i18n="k076">Código, issues y contribuciones de la comunidad.</p>
+            <a class="card-link" href="https://discord.gg/4r8AmxSB2B" target="_blank" rel="noopener" data-i18n="k077">Ver repositorios →</a>
           </article>
           <article class="card">
             <div class="card-num">Team</div>
-            <h3>Equipo</h3>
+            <h3 data-i18n="k078">Equipo</h3>
             <p>Jose Dragic · Joaquín Décima · Faustino Echevarrieta</p>
-            <a class="card-link" href="#" target="_blank" rel="noopener">Contribuir →</a>
+            <a class="card-link" href="#" target="_blank" rel="noopener" data-i18n="k079">Contribuir →</a>
           </article>
         </div>
       </div>
@@ -462,9 +463,9 @@
     <!-- SOPORTE TÉCNICO -->
     <section class="section alt" id="support">
       <div class="wrap">
-        <div class="section-label">07 · Soporte técnico</div>
-        <h2>¿Necesitas ayuda?</h2>
-        <p class="section-lead">
+        <div class="section-label" data-i18n="k080">07 · Soporte técnico</div>
+        <h2 data-i18n="k081">¿Necesitas ayuda?</h2>
+        <p class="section-lead" data-i18n="k082">
           Antes de abrir un ticket, revisa la documentación y los issues conocidos.
           La comunidad responde en español Ingles y portugués.
         </p>
@@ -472,57 +473,57 @@
         <div class="cards support-cards">
           <article class="card">
             <div class="card-num">01</div>
-            <h3>Documentación</h3>
-            <p>Guías de instalación, particiones, drivers y post-instalación. Proximamente</p>
-            <a class="card-link" href="#">Abrir wiki →</a>
+            <h3 data-i18n="k083">Documentación</h3>
+            <p data-i18n="k084">Guías de instalación, particiones, drivers y post-instalación. Proximamente</p>
+            <a class="card-link" href="#" data-i18n="k085">Abrir wiki →</a>
           </article>
           <article class="card">
             <div class="card-num">02</div>
             <h3>GitHub Issues</h3>
-            <p>Bugs de la ISO, del instalador o de la app de bienvenida.</p>
-            <a class="card-link" href="https://github.com/archlatam/archlatam-welcome/issues" target="_blank" rel="noopener">Reportar problema →</a>
+            <p data-i18n="k086">Bugs de la ISO, del instalador o de la app de bienvenida.</p>
+            <a class="card-link" href="https://github.com/archlatam/archlatam-welcome/issues" target="_blank" rel="noopener" data-i18n="k087">Reportar problema →</a>
           </article>
           <article class="card">
             <div class="card-num">03</div>
-            <h3>Comunidad</h3>
-            <p>Preguntas generales, configuración y consejos de uso diario.</p>
-            <a class="card-link" href="https://discord.gg/4r8AmxSB2B" target="_blank" rel="noopener">Canales oficiales →</a>
+            <h3 data-i18n="k004">Comunidad</h3>
+            <p data-i18n="k088">Preguntas generales, configuración y consejos de uso diario.</p>
+            <a class="card-link" href="https://discord.gg/4r8AmxSB2B" target="_blank" rel="noopener" data-i18n="k089">Canales oficiales →</a>
           </article>
         </div>
 
         <div class="support-box">
-          <h3 class="dl-steps-title">Al pedir ayuda, incluye esto</h3>
+          <h3 class="dl-steps-title" data-i18n="k090">Al pedir ayuda, incluye esto</h3>
           <ul class="support-checklist">
-            <li>Versión de la ISO (ej. <code>Core-2026.11.27</code>)</li>
-            <li>Si es sesión <strong>Live</strong> o sistema ya instalado</li>
-            <li>Qué intentaste hacer y qué error viste (texto o captura)</li>
-            <li>Hardware relevante (GPU, Wi‑Fi) si el problema es de drivers</li>
+            <li data-i18n="k091">Versión de la ISO (ej. <code>Core-2026.11.27</code>)</li>
+            <li data-i18n="k092">Si es sesión <strong>Live</strong> o sistema ya instalado</li>
+            <li data-i18n="k093">Qué intentaste hacer y qué error viste (texto o captura)</li>
+            <li data-i18n="k094">Hardware relevante (GPU, Wi‑Fi) si el problema es de drivers</li>
           </ul>
           <div class="code-block" style="margin-top: 1rem;">
             <code>cat /etc/os-release && uname -r</code>
-            <button class="copy-btn" type="button" aria-label="Copiar">Copiar</button>
+            <button class="copy-btn" type="button" aria-label="Copiar" data-i18n-aria-label="a03" data-i18n="k048">Copiar</button>
           </div>
-          <p class="dl-steps-note">Ese comando muestra la versión del sistema y del kernel.</p>
+          <p class="dl-steps-note" data-i18n="k095">Ese comando muestra la versión del sistema y del kernel.</p>
         </div>
 
         <div class="support-faq">
-          <h3 class="dl-steps-title">Problemas frecuentes</h3>
+          <h3 class="dl-steps-title" data-i18n="k096">Problemas frecuentes</h3>
           <div class="faq-list">
             <details class="faq-item">
-              <summary>La ISO no arranca en mi PC</summary>
-              <p>Prueba USB en otro puerto, desactiva Secure Boot temporalmente, o graba de nuevo con Ventoy/Rufus en modo DD. Confirma que la máquina sea x86_64.</p>
+              <summary data-i18n="k097">La ISO no arranca en mi PC</summary>
+              <p data-i18n="k098">Prueba USB en otro puerto, desactiva Secure Boot temporalmente, o graba de nuevo con Ventoy/Rufus en modo DD. Confirma que la máquina sea x86_64.</p>
             </details>
             <details class="faq-item">
-              <summary>No tengo red / Wi‑Fi en el live</summary>
-              <p>Conecta por cable si puedes. Si es Wi‑Fi, anota el chipset (<code>lspci -nn | grep -i net</code>) y busca el firmware en la wiki de Arch o en nuestros issues.</p>
+              <summary data-i18n="k099">No tengo red / Wi‑Fi en el live</summary>
+              <p data-i18n="k100">Conecta por cable si puedes. Si es Wi‑Fi, anota el chipset (<code>lspci -nn | grep -i net</code>) y busca el firmware en la wiki de Arch o en nuestros issues.</p>
             </details>
             <details class="faq-item">
-              <summary>Calamares no abre o falla al instalar</summary>
-              <p>Ejecuta desde terminal <code>calamares</code> y copia el error. Revisa espacio en disco, particiones y que el medio USB no esté dañado (verifica SHA256).</p>
+              <summary data-i18n="k101">Calamares no abre o falla al instalar</summary>
+              <p data-i18n="k102">Ejecuta desde terminal <code>calamares</code> y copia el error. Revisa espacio en disco, particiones y que el medio USB no esté dañado (verifica SHA256).</p>
             </details>
             <details class="faq-item">
-              <summary>Pantalla negra o drivers de GPU</summary>
-              <p>En el menú de arranque prueba opciones de nomodeset. Si tienes una tarjeta NVIDIA, el instalador la detecta e instala el driver de la serie 580 o 470 según corresponda. Para AMD consulta la documentación de Arch.</p>
+              <summary data-i18n="k103">Pantalla negra o drivers de GPU</summary>
+              <p data-i18n="k104">En el menú de arranque prueba opciones de nomodeset. Si tienes una tarjeta NVIDIA, el instalador la detecta e instala el driver de la serie 580 o 470 según corresponda. Para AMD consulta la documentación de Arch.</p>
             </details>
           </div>
         </div>
@@ -532,17 +533,17 @@
     <!-- CTA -->
     <section class="section cta">
       <div class="wrap">
-        <h2>Empieza con Core Linux hoy.</h2>
-        <p class="section-lead">Descarga la ISO, arranca en live e instala cuando quieras.</p>
-        <a class="btn primary large" href="#download">Descargar Core ISO</a>
-        <p class="meta">Basado en Arch Linux · KDE Plasma · x86_64 · Comunidad ArchLatam</p>
+        <h2 data-i18n="k105">Empieza con Core Linux hoy.</h2>
+        <p class="section-lead" data-i18n="k106">Descarga la ISO, arranca en live e instala cuando quieras.</p>
+        <a class="btn primary large" href="#download" data-i18n="k010">Descargar Core ISO</a>
+        <p class="meta" data-i18n="k107">Basado en Arch Linux · KDE Plasma · x86_64 · Comunidad ArchLatam</p>
       </div>
     </section>
 
     <!-- Donate -->
     <section class="section cta">
       <div class="wrap">
-        <h2>Donaciones.</h2>
+        <h2 data-i18n="k108">Donaciones.</h2>
         <form action="https://www.paypal.com/donate" method="post" target="_top">
 <input type="hidden" name="hosted_button_id" value="992A7JFKCFALJ" />
 <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate with PayPal button" />
@@ -559,17 +560,20 @@
         <span class="logo-mark small"></span>
         <span>archlatam</span>
       </div>
-      <p>Comunidad Arch Linux · Latinoamérica</p>
+      <p data-i18n="k109">Comunidad Arch Linux · Latinoamérica</p>
     </div>
   </footer>
 
+  <script src="i18n.js?v=20261127a"></script>
   <script>
-    document.querySelector('.copy-btn')?.addEventListener('click', async (e) => {
-      const code = e.target.previousElementSibling.textContent;
+    document.querySelectorAll('.copy-btn').forEach((btn) => btn.addEventListener('click', async (e) => {
+      const b = e.currentTarget;
+      const code = b.previousElementSibling.textContent;
       await navigator.clipboard.writeText(code);
-      e.target.textContent = 'Copiado';
-      setTimeout(() => e.target.textContent = 'Copiar', 1500);
-    });
+      const en = () => document.documentElement.lang === 'en';
+      b.textContent = en() ? 'Copied' : 'Copiado';
+      setTimeout(() => { b.textContent = en() ? 'Copy' : 'Copiar'; }, 1500);
+    }));
 
     // Terminal del hero: escribe el texto letra por letra
     (() => {
@@ -583,15 +587,21 @@
       el.textContent = '';
       cursor.classList.add('typing');
       let i = 0;
+      let timer;
+      // Si se cambia el idioma mientras escribe, se detiene y queda el texto completo
+      window.addEventListener('langchange', () => {
+        clearTimeout(timer);
+        cursor.classList.remove('typing');
+      });
       const tick = () => {
         el.textContent = full.slice(0, ++i);
         if (i < full.length) {
-          setTimeout(tick, 45 + Math.random() * 55);
+          timer = setTimeout(tick, 45 + Math.random() * 55);
         } else {
           cursor.classList.remove('typing');
         }
       };
-      setTimeout(tick, 600);
+      timer = setTimeout(tick, 600);
     })();
 
     const bar = document.getElementById('bar');
