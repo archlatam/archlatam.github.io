@@ -1,0 +1,58 @@
+/* Estética de archlatam.github.io aplicada a Starlight */
+:root {
+  --sl-font: "Instrument Sans", system-ui, sans-serif;
+  --sl-font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Tema oscuro (por defecto) */
+  --sl-color-black: #0b0c13;
+  --sl-color-gray-6: #12141c;
+  --sl-color-gray-5: #1b1e2a;
+  --sl-color-gray-4: #5c6170;
+  --sl-color-gray-3: #8b90a0;
+  --sl-color-gray-2: #c9ccd8;
+  --sl-color-gray-1: #e1e4ee;
+  --sl-color-white: #f2f4fa;
+  --sl-color-accent-low: #1d2a14;
+  --sl-color-accent: #7eb85a;
+  --sl-color-accent-high: #9ece6a;
+  --sl-color-text-accent: #9ece6a;
+  --sl-color-bg-nav: #0b0c13;
+  --sl-color-bg-sidebar: #0b0c13;
+}
+
+:root[data-theme='light'] {
+  --sl-color-black: #ffffff;
+  --sl-color-gray-6: #f3f5f9;
+  --sl-color-gray-5: #e3e6ee;
+  --sl-color-gray-4: #8b90a0;
+  --sl-color-gray-3: #5c6170;
+  --sl-color-gray-2: #3a3e4c;
+  --sl-color-gray-1: #20232e;
+  --sl-color-white: #0b0c13;
+  --sl-color-accent-low: #dcefc9;
+  --sl-color-accent: #4e8a2a;
+  --sl-color-accent-high: #2f5a17;
+  --sl-color-text-accent: #3c7020;
+  --sl-color-bg-nav: #ffffff;
+  --sl-color-bg-sidebar: #ffffff;
+}
+
+h1, h2, h3, h4,
+.site-title,
+.sl-markdown-content :is(h1, h2, h3, h4) {
+  font-family: "Chakra Petch", var(--sl-font), sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.site-title { font-weight: 600; }
+
+/* Bloques de código y código en línea, como en el sitio */
+.sl-markdown-content :not(pre) > code {
+  border-radius: 5px;
+}
+
+/* Botones y enlaces del hero */
+.sl-link-button.primary {
+  color: #0b0c13;
+  font-weight: 600;
+}

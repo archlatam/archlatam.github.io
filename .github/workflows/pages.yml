@@ -1,0 +1,57 @@
+# Publica el sitio principal (raíz del repo) y la wiki (wiki-src/ → /wiki) en GitHub Pages.
+# Requiere: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+name: Publicar sitio y wiki
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Compilar la wiki (Starlight)
+        working-directory: wiki-src
+        run: |
+          npm install
+          npm run build
+
+      - name: Armar el sitio (raíz + /wiki)
+        run: |
+          mkdir _site
+          rsync -a \
+            --exclude='.git' --exclude='.github' --exclude='wiki-src' --exclude='_site' \
+            ./ _site/
+          mkdir -p _site/wiki
+          cp -r wiki-src/dist/. _site/wiki/
+          touch _site/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
