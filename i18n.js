@@ -74,8 +74,6 @@ window.I18N_EN = {
   "k071": "06 · Community",
   "k072": "ArchLatam is more than an ISO.",
   "k073": "Forums, guides, chat and people who use Arch in Latin America. If you like Arch, this is your place.",
-  "k074": "Installation and configuration guides in Spanish.",
-  "k075": "Go to the wiki →",
   "k076": "Code, issues and community contributions.",
   "k077": "View repositories →",
   "k078": "Team",
