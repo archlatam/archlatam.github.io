@@ -55,6 +55,11 @@ export default defineConfig({
           items: [{ slug: 'virtualization' }],
         },
         {
+          label: 'Bootloader',
+          translations: { en: 'Bootloader', 'pt-BR': 'Gerenciador de boot' },
+          items: [{ slug: 'bootloader' }],
+        },
+        {
           label: 'Política',
           translations: { en: 'Policy', 'pt-BR': 'Política' },
           items: [{ slug: 'policy' }],
