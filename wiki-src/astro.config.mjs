@@ -60,6 +60,11 @@ export default defineConfig({
           items: [{ slug: 'bootloader' }],
         },
         {
+          label: 'NVIDIA',
+          translations: { en: 'NVIDIA', 'pt-BR': 'NVIDIA' },
+          items: [{ slug: 'nvidia' }],
+        },
+        {
           label: 'Política',
           translations: { en: 'Policy', 'pt-BR': 'Política' },
           items: [{ slug: 'policy' }],
