@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="base.css?v=20261116a">
+  <link rel="stylesheet" href="base.css?v=20261127a">
 </head>
 <body>
   <header class="top-bar" id="bar">
@@ -48,7 +48,7 @@
         <div class="badges">
           <div class="badge">
             <span class="dot"></span>
-            Core 2026.10.30 · x86_64
+            Core 2026.11.27 «Fitz Roy» · x86_64
           </div>
           <a class="badge beta" href="#beta">
             <span class="dot"></span>
@@ -257,9 +257,9 @@
     <section class="section" id="download">
       <div class="wrap">
         <div class="section-label">04 · Descargas</div>
-        <h2>Descarga Core Linux</h2>
+        <h2>Descarga Core Linux «Fitz Roy»</h2>
         <p class="section-lead">
-          Última ISO publicada. Después de bajarla, verifica el checksum y grábala en un USB.
+          Última ISO publicada, compilada el 27 de noviembre de 2026. Después de bajarla, verifica el checksum y grábala en un USB.
         </p>
 
         <div class="dl-grid">
@@ -267,14 +267,19 @@
           <div class="download-card featured">
             <div class="download-badge">Recomendado</div>
             <div class="download-info">
-              <div class="download-name">Core-2026.10.30-x86_64.iso</div>
+              <div class="download-name">Core-2026.11.27-x86_64.iso</div>
               <div class="download-meta">x86_64 · KDE Plasma · Rolling · Live + instalador</div>
+              <div class="download-feats">
+                <span class="feat">Fitz Roy</span>
+                <span class="feat">Detección de NVIDIA</span>
+                <span class="feat">Drivers serie 580 y 470</span>
+              </div>
             </div>
             <div class="download-actions">
-              <a class="btn primary" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.10.30-x86_64.iso">
+              <a class="btn primary" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.11.27-x86_64.iso">
                 Descargar ISO
               </a>
-              <a class="btn ghost" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.10.30-x86_64.iso.sha256">
+              <a class="btn ghost" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.11.27-x86_64.iso.sha256">
                 Archivo SHA256
               </a>
             </div>
@@ -287,7 +292,7 @@
               <div class="download-meta">Verifica que la ISO no esté corrupta ni alterada</div>
             </div>
             <div class="download-actions">
-              <a class="btn ghost" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.10.30-x86_64.iso.sha256">
+              <a class="btn ghost" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.11.27-x86_64.iso.sha256">
                 Descargar .sha256
               </a>
             </div>
@@ -301,7 +306,7 @@
             Guarda el archivo <code>.sha256</code> en la misma carpeta que la ISO y ejecuta:
           </p>
           <div class="code-block">
-            <code>sha256sum -c Core-2026.10.30-x86_64.iso.sha256</code>
+            <code>sha256sum -c Core-2026.11.27-x86_64.iso.sha256</code>
             <button class="copy-btn" type="button" aria-label="Copiar">Copiar</button>
           </div>
           <p class="dl-steps-note">
@@ -317,7 +322,7 @@
               <h3>Linux</h3>
               <p>Con <code>dd</code> (sustituye <code>sdX</code> por tu dispositivo):</p>
               <div class="code-block compact">
-                <code>sudo dd if=Core-2026.10.30-x86_64.iso of=/dev/sdX bs=4M status=progress && sync</code>
+                <code>sudo dd if=Core-2026.11.27-x86_64.iso of=/dev/sdX bs=4M status=progress && sync</code>
               </div>
             </div>
             <div class="use">
@@ -488,7 +493,7 @@
         <div class="support-box">
           <h3 class="dl-steps-title">Al pedir ayuda, incluye esto</h3>
           <ul class="support-checklist">
-            <li>Versión de la ISO (ej. <code>Core-2026.10.30</code>)</li>
+            <li>Versión de la ISO (ej. <code>Core-2026.11.27</code>)</li>
             <li>Si es sesión <strong>Live</strong> o sistema ya instalado</li>
             <li>Qué intentaste hacer y qué error viste (texto o captura)</li>
             <li>Hardware relevante (GPU, Wi‑Fi) si el problema es de drivers</li>
@@ -517,7 +522,7 @@
             </details>
             <details class="faq-item">
               <summary>Pantalla negra o drivers de GPU</summary>
-              <p>En el menú de arranque prueba opciones de nomodeset. Para NVIDIA/AMD consulta la documentación de Arch sobre drivers propietarios u open source.</p>
+              <p>En el menú de arranque prueba opciones de nomodeset. Si tienes una tarjeta NVIDIA, el instalador la detecta e instala el driver de la serie 580 o 470 según corresponda. Para AMD consulta la documentación de Arch.</p>
             </details>
           </div>
         </div>
