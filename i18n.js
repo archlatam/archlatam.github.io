@@ -84,7 +84,7 @@ window.I18N_EN = {
   "k081": "Need help?",
   "k082": "Before opening a ticket, check the documentation and known issues. The community answers in Spanish, English and Portuguese.",
   "k083": "Documentation",
-  "k084": "Guides for installation, partitions, drivers and post-install. Coming soon.",
+  "k084": "Guides for installation, partitions, drivers and post-install.",
   "k085": "Open wiki →",
   "k086": "Bugs in the ISO, the installer or the welcome app.",
   "k087": "Report a problem →",
