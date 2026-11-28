@@ -10,6 +10,10 @@ The bootloader is the first program that runs when the computer starts: it loads
 | Configuration | `/boot/limine.conf` | `/boot/grub/grub.cfg` (generated) |
 | How to edit | Plain text file, by hand | Edit `/etc/default/grub` and run `grub-mkconfig` |
 
+## Our installer
+
+Core Linux is installed with [Calamares](https://calamares.io/), an open-source graphical installer. We use a version adapted for the project, whose code lives on [Codeberg](https://codeberg.org/m4teo/calamares/src/branch/calamares-dev). During installation you can choose **Limine** (default) or **GRUB** as the bootloader, and the installer sets up its configuration for you (`/boot/limine.conf` in the case of Limine).
+
 ## Limine
 
 [Limine](https://github.com/limine-bootloader/limine) is a modern, lightweight bootloader with a very simple configuration. Official Arch Linux documentation: [Limine on the ArchWiki](https://wiki.archlinux.org/title/Limine).

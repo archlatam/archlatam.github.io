@@ -10,6 +10,10 @@ O gerenciador de boot (bootloader) é o primeiro programa executado ao ligar o c
 | Configuração | `/boot/limine.conf` | `/boot/grub/grub.cfg` (gerado) |
 | Como editar | Arquivo de texto simples, à mão | Edite `/etc/default/grub` e execute `grub-mkconfig` |
 
+## Nosso instalador
+
+O Core Linux é instalado com o [Calamares](https://calamares.io/), um instalador gráfico de código aberto. Usamos uma versão adaptada para o projeto, cujo código está no [Codeberg](https://codeberg.org/m4teo/calamares/src/branch/calamares-dev). Durante a instalação você pode escolher o **Limine** (padrão) ou o **GRUB** como gerenciador de boot, e o instalador deixa a configuração pronta (`/boot/limine.conf` no caso do Limine).
+
 ## Limine
 
 O [Limine](https://github.com/limine-bootloader/limine) é um gerenciador de boot moderno e leve, com configuração muito simples. Documentação oficial do Arch Linux: [Limine na ArchWiki](https://wiki.archlinux.org/title/Limine).
