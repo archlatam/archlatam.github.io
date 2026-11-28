@@ -12,7 +12,7 @@ El bootloader (gestor de arranque) es el primer programa que se ejecuta al encen
 
 ## Limine
 
-[Limine](https://limine-bootloader.github.io/) es un gestor de arranque moderno y ligero, con una configuración muy simple. Documentación oficial de Arch Linux: [Limine en la ArchWiki](https://wiki.archlinux.org/title/Limine).
+[Limine](https://github.com/limine-bootloader/limine) es un gestor de arranque moderno y ligero, con una configuración muy simple. Documentación oficial de Arch Linux: [Limine en la ArchWiki](https://wiki.archlinux.org/title/Limine).
 
 ### El archivo de configuración
 

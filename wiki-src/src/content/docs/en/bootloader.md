@@ -12,7 +12,7 @@ The bootloader is the first program that runs when the computer starts: it loads
 
 ## Limine
 
-[Limine](https://limine-bootloader.github.io/) is a modern, lightweight bootloader with a very simple configuration. Official Arch Linux documentation: [Limine on the ArchWiki](https://wiki.archlinux.org/title/Limine).
+[Limine](https://github.com/limine-bootloader/limine) is a modern, lightweight bootloader with a very simple configuration. Official Arch Linux documentation: [Limine on the ArchWiki](https://wiki.archlinux.org/title/Limine).
 
 ### The configuration file
 

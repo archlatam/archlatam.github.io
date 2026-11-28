@@ -12,7 +12,7 @@ O gerenciador de boot (bootloader) é o primeiro programa executado ao ligar o c
 
 ## Limine
 
-O [Limine](https://limine-bootloader.github.io/) é um gerenciador de boot moderno e leve, com configuração muito simples. Documentação oficial do Arch Linux: [Limine na ArchWiki](https://wiki.archlinux.org/title/Limine).
+O [Limine](https://github.com/limine-bootloader/limine) é um gerenciador de boot moderno e leve, com configuração muito simples. Documentação oficial do Arch Linux: [Limine na ArchWiki](https://wiki.archlinux.org/title/Limine).
 
 ### O arquivo de configuração
 
