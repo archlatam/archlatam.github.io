@@ -9,7 +9,7 @@ Latest published ISO, built on November 27, 2026.
 
 | File | Download |
 | --- | --- |
-| `Core-2026.11.27-x86_64.iso` | [ISO](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.11.27-x86_64.iso) · [SHA256](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2026.11.27-x86_64.iso.sha256) |
+| `Core-2026.11.27-x86_64.iso` | [ISO](#) · [SHA256](#) |
 
 ## Verify the download
 
