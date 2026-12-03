@@ -9,7 +9,7 @@ description: "ISO oficial, checksum y requisitos mínimos."
 
 | Archivo | Descarga |
 | --- | --- |
-| `Core-2.1-x86_64.iso` | [ISO](https://drive.google.com/file/d/1alPkdq1s5n5YAdSnVG_8jeWuOHtdj01T/view?usp=drive_link) · [SHA256](https://drive.google.com/file/d/1gf3US_woiPkmhJ8hZrloImTA0v3SvDEa/view?usp=drive_link) |
+| `Core-2.1-x86_64.iso` | [ISO](https://drive.google.com/file/d/1N0831HnsLBP53kGG7PjpGCMVE-d2Wpo4/view?usp=drive_link) · [SHA256](https://drive.google.com/file/d/1ysr726XXQGTUPz8Aw86orjCjvxdO_F_U/view?usp=drive_link) |
 
 ## Verificar la descarga
 
