@@ -5,18 +5,18 @@ description: "ISO oficial, checksum y requisitos mínimos."
 
 ## La ISO
 
-Última ISO publicada, compilada el 27 de noviembre de 2026.
+Última ISO publicada.
 
 | Archivo | Descarga |
 | --- | --- |
-| `Core-2026.11.27-x86_64.iso` | [ISO](#) · [SHA256](#) |
+| `Core-2.1-x86_64.iso` | [ISO](https://drive.google.com/file/d/1alPkdq1s5n5YAdSnVG_8jeWuOHtdj01T/view?usp=drive_link) · [SHA256](https://drive.google.com/file/d/1gf3US_woiPkmhJ8hZrloImTA0v3SvDEa/view?usp=drive_link) |
 
 ## Verificar la descarga
 
 Guarda el archivo `.sha256` en la misma carpeta que la ISO y ejecuta:
 
 ```bash
-sha256sum -c Core-2026.11.27-x86_64.iso.sha256
+sha256sum -c Core-2.1-x86_64.iso.sha256
 ```
 
 Debe mostrar `OK`. Si falla, descarga la ISO de nuevo.
@@ -26,7 +26,7 @@ Debe mostrar `OK`. Si falla, descarga la ISO de nuevo.
 ### Linux
 
 ```bash
-sudo dd if=Core-2026.11.27-x86_64.iso of=/dev/sdX bs=4M status=progress && sync
+sudo dd if=Core-2.1-x86_64.iso of=/dev/sdX bs=4M status=progress && sync
 ```
 
 :::caution[Cuidado]

@@ -7,7 +7,7 @@ description: "Everything you need to download, install and use Core Linux."
 
 Core is an Arch Linux-based ISO prepared by the ArchLatam community: Calamares graphical installer, KDE Plasma or GNOME desktop, GRUB or Limine bootloader, snapshots and automatic NVIDIA card detection.
 
-Current version: **Core 2026.11.27 «Fitz Roy»**.
+Current version: **Core 2.1 «Fitz Roy»**.
 
 ## The shortest path
 
@@ -22,7 +22,7 @@ If the installer stops with an error, you will find the file **`archlatam-instal
 
 1. Do not shut the computer down yet: copy `archlatam-install.log` to a USB drive or upload it from the live session.
 2. Open an [issue in the support repository](https://github.com/archlatam/support/issues/new/choose) and attach the file.
-3. Tell us your Core version (for example `2026.11.27`), whether you use UEFI or BIOS, the bootloader you chose (Limine or GRUB) and your hardware.
+3. Tell us your Core version (for example `2.1`), whether you use UEFI or BIOS, the bootloader you chose (Limine or GRUB) and your hardware.
 
 :::caution[Review the log before posting it]
 Issues are public. Open the file and check that it contains no passwords, keys or personal data (see the [community policy](/wiki/en/policy/)).
