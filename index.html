@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="base.css?v=20261128a">
+  <link rel="stylesheet" href="base.css?v=20261205a">
 </head>
 <body>
   <header class="top-bar" id="bar">
@@ -29,7 +29,6 @@
         <a href="#features" data-i18n="k001">Características</a>
         <a href="#shots" data-i18n="k002">Capturas</a>
         <a href="#download" data-i18n="k003">Descargar</a>
-        <a href="#beta">Pre-release</a>
         <a href="#community" data-i18n="k004">Comunidad</a>
         <a href="#support" data-i18n="k005">Soporte</a>
         <a href="wiki/">Wiki</a>
@@ -52,10 +51,6 @@
             <span class="dot"></span>
             Core 2.1 «Fitz Roy» · x86_64
           </div>
-          <a class="badge beta" href="#beta">
-            <span class="dot"></span>
-            Pre-release 1 «Pampa» · 2026.11.16 · x86_64
-          </a>
         </div>
 
         <div class="term" aria-hidden="true">
@@ -347,91 +342,10 @@
       </div>
     </section>
 
-    <!-- PRE-RELEASE -->
-    <section class="section alt" id="beta">
-      <div class="wrap">
-        <div class="section-label">05 · Pre-release</div>
-        <h2 data-i18n="k057">Pre-release 1 «Pampa».<br><span class="muted">Instálala en tu equipo.</span></h2>
-        <p class="section-lead" data-i18n="k058">
-          Compilación previa con las novedades que van a llegar a la ISO estable.
-          Se puede instalar en una máquina real, tanto en equipos de escritorio como portátiles.
-        </p>
-
-        <div class="beta-announce" role="note" data-i18n="k059">
-          <strong>Publicación oficial muy pronto.</strong>
-          Estamos cerrando los últimos detalles para lanzar la ISO oficial de ArchLatam.
-        </div>
-
-        <div class="beta-warning" role="note" data-i18n="k060">
-          <strong>Versión pre-release.</strong>
-          Puede tener errores. Haz una copia de tus datos antes de instalar y, si encuentras un fallo, repórtalo para ayudarnos a corregirlo.
-        </div>
-
-        <div class="dl-grid">
-          <div class="download-card beta">
-            <div class="download-badge beta">Pre-release 1</div>
-            <div class="download-info">
-              <div class="download-name">Core-2026.11.16-x86_64.iso</div>
-              <div class="download-meta" data-i18n="k061">x86_64 · KDE Plasma · Rolling · Live + instalador · Pampa</div>
-            </div>
-            <div class="download-actions">
-              <a class="btn primary" href="https://drive.google.com/file/d/1rB03qEG8X-ZrZro_yU57e2nkejOX3dN7/view?usp=drive_link" target="_blank" rel="noopener" data-i18n="k006">Descargar ISO</a>
-              <a class="btn ghost" href="https://drive.google.com/file/d/1WbbwCRY6f2WKkujlWhFPWg7tLgsz2rVp/view?usp=drive_link" target="_blank" rel="noopener" data-i18n="k042">Archivo SHA256</a>
-            </div>
-          </div>
-        </div>
-
-        <figure class="shot shot-wide beta-shot">
-          <div class="shot-frame">
-            <div class="shot-chrome">
-              <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-              <span class="shot-title" data-i18n="k062">Escritorio · Pre-release 1</span>
-            </div>
-            <div class="shot-canvas">
-              <img src="media/beta.png" alt="Escritorio de la ISO Pre-release 1 Pampa con KDE Plasma y Dolphin" data-i18n-alt="a02"
-                   width="1710" height="961" loading="lazy" decoding="async">
-            </div>
-          </div>
-          <figcaption data-i18n="k063">Así se ve Pre-release 1 «Pampa»</figcaption>
-        </figure>
-
-        <div class="dl-steps">
-          <h3 class="dl-steps-title" data-i18n="k045">Verificar la descarga</h3>
-          <p class="dl-steps-lead" data-i18n="k046">
-            Guarda el archivo <code>.sha256</code> en la misma carpeta que la ISO y ejecuta:
-          </p>
-          <div class="code-block compact">
-            <code>sha256sum -c Core-2026.11.16-x86_64.iso.sha256</code>
-          </div>
-          <p class="dl-steps-note" data-i18n="k047">
-            Debe mostrar <code>OK</code>. Si falla, vuelve a descargar la ISO.
-          </p>
-        </div>
-
-        <div class="dl-steps">
-          <h3 class="dl-steps-title" data-i18n="k064">Qué esperar de esta versión</h3>
-          <div class="use-grid">
-            <div class="use">
-              <h3 data-i18n="k065">Novedades en prueba</h3>
-              <p data-i18n="k066">Cambios del instalador, temas y paquetes nuevos que van a llegar a la ISO oficial.</p>
-            </div>
-            <div class="use">
-              <h3 data-i18n="k067">Posibles fallos</h3>
-              <p data-i18n="k068">Al ser una versión previa, algo puede fallar. Si algo no funciona, usa la ISO estable de Core.</p>
-            </div>
-            <div class="use">
-              <h3 data-i18n="k069">Tu opinión cuenta</h3>
-              <p data-i18n="k070">Reporta errores y cuéntanos tu experiencia en nuestro <a class="card-link" href="https://discord.gg/4r8AmxSB2B" target="_blank" rel="noopener">Discord</a>, e indica que es la Pre-release 1.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- COMMUNITY -->
     <section class="section" id="community">
       <div class="wrap">
-        <div class="section-label" data-i18n="k071">06 · Comunidad</div>
+        <div class="section-label" data-i18n="k071">05 · Comunidad</div>
         <h2 data-i18n="k072">ArchLatam es más que una ISO.</h2>
         <p class="section-lead" data-i18n="k073">
           Foros, guías, chat y gente que usa Arch en Latinoamérica.
@@ -458,7 +372,7 @@
     <!-- SOPORTE TÉCNICO -->
     <section class="section alt" id="support">
       <div class="wrap">
-        <div class="section-label" data-i18n="k080">07 · Soporte técnico</div>
+        <div class="section-label" data-i18n="k080">06 · Soporte técnico</div>
         <h2 data-i18n="k081">¿Necesitas ayuda?</h2>
         <p class="section-lead" data-i18n="k082">
           Antes de abrir un ticket, revisa la documentación y los issues conocidos.
@@ -559,7 +473,7 @@
     </div>
   </footer>
 
-  <script src="i18n.js?v=20261128a"></script>
+  <script src="i18n.js?v=20261205a"></script>
   <script>
     document.querySelectorAll('.copy-btn').forEach((btn) => btn.addEventListener('click', async (e) => {
       const b = e.currentTarget;
