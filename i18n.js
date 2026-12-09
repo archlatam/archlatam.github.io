@@ -75,7 +75,7 @@ window.I18N_EN = {
   "k088": "General questions, configuration and daily-use tips.",
   "k089": "Official channels →",
   "k090": "When asking for help, include this",
-  "k091": "ISO version (e.g. <code>Core-2.1</code>)",
+  "k091": "ISO version (e.g. <code>Core-2.2</code>)",
   "k092": "Whether it is a <strong>Live</strong> session or an installed system",
   "k093": "What you tried to do and what error you saw (text or screenshot)",
   "k094": "Relevant hardware (GPU, Wi‑Fi) if the problem is driver-related",

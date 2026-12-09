@@ -9,14 +9,14 @@ description: "ISO oficial, checksum e requisitos mínimos."
 
 | Arquivo | Download |
 | --- | --- |
-| `Core-2.1-x86_64.iso` | [ISO](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2.1-x86_64.iso) · [SHA256](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2.1-x86_64.iso.sha256) |
+| `Core-desktop-2.2-x86_64.iso` | [ISO](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-desktop-2.2-x86_64.iso) · [SHA256](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-desktop-2.2-x86_64.iso.sha256) |
 
 ## Verificar o download
 
 Salve o arquivo `.sha256` na mesma pasta da ISO e execute:
 
 ```bash
-sha256sum -c Core-2.1-x86_64.iso.sha256
+sha256sum -c Core-desktop-2.2-x86_64.iso.sha256
 ```
 
 Deve aparecer `OK`. Se falhar, baixe a ISO novamente.
@@ -26,7 +26,7 @@ Deve aparecer `OK`. Se falhar, baixe a ISO novamente.
 ### Linux
 
 ```bash
-sudo dd if=Core-2.1-x86_64.iso of=/dev/sdX bs=4M status=progress && sync
+sudo dd if=Core-desktop-2.2-x86_64.iso of=/dev/sdX bs=4M status=progress && sync
 ```
 
 :::caution[Cuidado]

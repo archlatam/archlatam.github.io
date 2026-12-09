@@ -9,14 +9,14 @@ Latest published ISO.
 
 | File | Download |
 | --- | --- |
-| `Core-2.1-x86_64.iso` | [ISO](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2.1-x86_64.iso) · [SHA256](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-2.1-x86_64.iso.sha256) |
+| `Core-desktop-2.2-x86_64.iso` | [ISO](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-desktop-2.2-x86_64.iso) · [SHA256](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-desktop-2.2-x86_64.iso.sha256) |
 
 ## Verify the download
 
 Save the `.sha256` file in the same folder as the ISO and run:
 
 ```bash
-sha256sum -c Core-2.1-x86_64.iso.sha256
+sha256sum -c Core-desktop-2.2-x86_64.iso.sha256
 ```
 
 It should show `OK`. If it fails, download the ISO again.
@@ -26,7 +26,7 @@ It should show `OK`. If it fails, download the ISO again.
 ### Linux
 
 ```bash
-sudo dd if=Core-2.1-x86_64.iso of=/dev/sdX bs=4M status=progress && sync
+sudo dd if=Core-desktop-2.2-x86_64.iso of=/dev/sdX bs=4M status=progress && sync
 ```
 
 :::caution[Careful]
