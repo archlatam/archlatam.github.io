@@ -34,7 +34,7 @@ window.I18N_EN = {
   "k031": "This is how Core Linux looks on the desktop.",
   "k032": "KDE Plasma, ready to work.",
   "k033": "Desktop · Plasma",
-  "k034": "Main desktop with panel and dock",
+  "k034": "«Pampa» desktop with panel and dock",
   "k035": "04 · Downloads",
   "k036": "Download Core Linux «Fitz Roy»",
   "k037": "Latest published ISO. After downloading it, verify the checksum and write it to a USB drive.",
@@ -75,7 +75,7 @@ window.I18N_EN = {
   "k088": "General questions, configuration and daily-use tips.",
   "k089": "Official channels →",
   "k090": "When asking for help, include this",
-  "k091": "ISO version (e.g. <code>Core-2.2</code>)",
+  "k091": "ISO version (e.g. <code>Core-2.2</code> or <code>Core-1.2-beta</code>)",
   "k092": "Whether it is a <strong>Live</strong> session or an installed system",
   "k093": "What you tried to do and what error you saw (text or screenshot)",
   "k094": "Relevant hardware (GPU, Wi‑Fi) if the problem is driver-related",
@@ -93,10 +93,16 @@ window.I18N_EN = {
   "k106": "Download the ISO, boot into live mode and install whenever you want.",
   "k107": "Based on Arch Linux · KDE Plasma · x86_64 · ArchLatam community",
   "k108": "Donations.",
-  "k109": "Arch Linux community · Latin America"
+  "k109": "Arch Linux community · Latin America",
+  "k110": "Beta 1.2 «Pampa» · x86_64 · KDE Plasma · dracut",
+  "k111": "GRUB and Limine",
+  "k112": "Swapfile",
+  "k113": "Snapshots",
+  "k114": "For the 1.2 «Pampa» beta (<code>coreos-1.2-x86_64.iso</code>):",
+  "k115": "Beta 1.2 «Pampa»:"
  },
  "attr": {
-  "a01": "Core Linux desktop with KDE Plasma",
+  "a01": "Core Linux «Pampa» desktop with KDE Plasma",
   "a03": "Copy"
  },
  "meta": {

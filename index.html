@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="base.css?v=20261205a">
+  <link rel="stylesheet" href="base.css?v=20261222a">
 </head>
 <body>
   <header class="top-bar" id="bar">
@@ -183,11 +183,11 @@
                 <span class="shot-title" data-i18n="k033">Escritorio · Plasma</span>
               </div>
               <div class="shot-canvas">
-                <img src="media/desktop-fitz-roy.png?v=20261209" alt="Escritorio de Core Linux con KDE Plasma" data-i18n-alt="a01"
-                     width="1920" height="1080" loading="lazy" decoding="async">
+                <img src="media/pampa.png?v=20261222" alt="Escritorio de Core Linux «Pampa» con KDE Plasma" data-i18n-alt="a01"
+                     width="1676" height="942" loading="lazy" decoding="async">
               </div>
             </div>
-            <figcaption data-i18n="k034">Escritorio principal con panel y dock</figcaption>
+            <figcaption data-i18n="k034">Escritorio «Pampa» con panel y dock</figcaption>
           </figure>
 
           <!--
@@ -282,10 +282,34 @@
             </div>
           </div>
 
+          <!-- Beta 1.2 «Pampa» -->
+          <div class="download-card">
+            <div class="download-badge">Beta</div>
+            <div class="download-info">
+              <div class="download-name">coreos-1.2-x86_64.iso</div>
+              <div class="download-meta" data-i18n="k110">Beta 1.2 «Pampa» · x86_64 · KDE Plasma · dracut</div>
+              <div class="download-feats">
+                <span class="feat">Pampa</span>
+                <span class="feat">dracut</span>
+                <span class="feat" data-i18n="k111">GRUB y Limine</span>
+                <span class="feat" data-i18n="k112">Swapfile</span>
+                <span class="feat" data-i18n="k113">Snapshots</span>
+              </div>
+            </div>
+            <div class="download-actions">
+              <a class="btn primary" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/coreos-1.2-x86_64.iso" target="_blank" rel="noopener" data-i18n="k006">
+                Descargar ISO
+              </a>
+              <a class="btn ghost" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/coreos-1.2-x86_64.iso.sha256" target="_blank" rel="noopener" data-i18n="k042">
+                Archivo SHA256
+              </a>
+            </div>
+          </div>
+
           <!-- Checksum aparte -->
           <div class="download-card">
             <div class="download-info">
-              <div class="download-name">Checksum SHA256</div>
+              <div class="download-name">Checksum SHA256 · Core 2.2</div>
               <div class="download-meta" data-i18n="k043">Verifica que la ISO no esté corrupta ni alterada</div>
             </div>
             <div class="download-actions">
@@ -309,6 +333,13 @@
           <p class="dl-steps-note" data-i18n="k047">
             Debe mostrar <code>OK</code>. Si falla, vuelve a descargar la ISO.
           </p>
+          <p class="dl-steps-lead" style="margin-top: 1rem;" data-i18n="k114">
+            Para la beta 1.2 «Pampa» (<code>coreos-1.2-x86_64.iso</code>):
+          </p>
+          <div class="code-block">
+            <code>sha256sum -c coreos-1.2-x86_64.iso.sha256</code>
+            <button class="copy-btn" type="button" aria-label="Copiar" data-i18n-aria-label="a03" data-i18n="k048">Copiar</button>
+          </div>
         </div>
 
         <!-- Crear USB -->
@@ -320,6 +351,11 @@
               <p data-i18n="k050">Con <code>dd</code> (sustituye <code>sdX</code> por tu dispositivo):</p>
               <div class="code-block compact">
                 <code>sudo dd if=Core-desktop-2.2-x86_64.iso of=/dev/sdX bs=4M status=progress && sync</code>
+              </div>
+              <p data-i18n="k115" style="margin-top: 0.85rem;">Beta 1.2 «Pampa»:</p>
+              <div class="code-block compact">
+                <code>sudo dd if=coreos-1.2-x86_64.iso of=/dev/sdX bs=4M status=progress && sync</code>
+                <button class="copy-btn" type="button" aria-label="Copiar" data-i18n-aria-label="a03" data-i18n="k048">Copiar</button>
               </div>
             </div>
             <div class="use">
@@ -403,7 +439,7 @@
         <div class="support-box">
           <h3 class="dl-steps-title" data-i18n="k090">Al pedir ayuda, incluye esto</h3>
           <ul class="support-checklist">
-            <li data-i18n="k091">Versión de la ISO (ej. <code>Core-2.2</code>)</li>
+            <li data-i18n="k091">Versión de la ISO (ej. <code>Core-2.2</code> o <code>Core-1.2-beta</code>)</li>
             <li data-i18n="k092">Si es sesión <strong>Live</strong> o sistema ya instalado</li>
             <li data-i18n="k093">Qué intentaste hacer y qué error viste (texto o captura)</li>
             <li data-i18n="k094">Hardware relevante (GPU, Wi‑Fi) si el problema es de drivers</li>
@@ -473,7 +509,7 @@
     </div>
   </footer>
 
-  <script src="i18n.js?v=20261205a"></script>
+  <script src="i18n.js?v=20261222a"></script>
   <script>
     document.querySelectorAll('.copy-btn').forEach((btn) => btn.addEventListener('click', async (e) => {
       const b = e.currentTarget;
