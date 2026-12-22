@@ -34,7 +34,7 @@ window.I18N_EN = {
   "k031": "This is how Core Linux looks on the desktop.",
   "k032": "KDE Plasma, ready to work.",
   "k033": "Desktop · Plasma",
-  "k034": "«Pampa» desktop with panel and dock",
+  "k034": "Main desktop with panel and dock",
   "k035": "04 · Downloads",
   "k036": "Download Core Linux «Fitz Roy»",
   "k037": "Latest published ISO. After downloading it, verify the checksum and write it to a USB drive.",
@@ -99,10 +99,12 @@ window.I18N_EN = {
   "k112": "Swapfile",
   "k113": "Snapshots",
   "k114": "For the 1.2 «Pampa» beta (<code>coreos-1.2-x86_64.iso</code>):",
-  "k115": "Beta 1.2 «Pampa»:"
+  "k115": "Beta 1.2 «Pampa»:",
+  "k116": "«Pampa» desktop of the 1.2 beta with panel and dock"
  },
  "attr": {
-  "a01": "Core Linux «Pampa» desktop with KDE Plasma",
+  "a01": "Core Linux desktop with KDE Plasma",
+  "a02": "Core Linux «Pampa» desktop with KDE Plasma",
   "a03": "Copy"
  },
  "meta": {
