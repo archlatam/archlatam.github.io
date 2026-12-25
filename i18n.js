@@ -36,8 +36,8 @@ window.I18N_EN = {
   "k033": "Desktop · Plasma",
   "k034": "Main desktop with panel and dock",
   "k035": "04 · Downloads",
-  "k036": "Download Core Linux «Fitz Roy»",
-  "k037": "Latest published ISO. After downloading it, verify the checksum and write it to a USB drive.",
+  "k036": "Download Core Linux",
+  "k037": "Stable: Fitz Roy 2.2 · Beta: Pampa 1.2. After downloading it, verify the checksum and write it to a USB drive.",
   "k038": "Recommended",
   "k039": "x86_64 · KDE Plasma · Rolling · Live + installer",
   "k040": "NVIDIA detection",
@@ -100,6 +100,7 @@ window.I18N_EN = {
   "k113": "Snapshots",
   "k114": "For the 1.2 «Pampa» beta (<code>coreos-1.2-x86_64.iso</code>):",
   "k115": "Beta 1.2 «Pampa»:",
+  "k117": "Test version: it may have bugs.",
   "k116": "«Pampa» desktop of the 1.2 beta with panel and dock"
  },
  "attr": {

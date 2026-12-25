@@ -180,7 +180,7 @@
             <div class="shot-frame">
               <div class="shot-chrome">
                 <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-                <span class="shot-title" data-i18n="k033">Escritorio · Plasma</span>
+                <span class="shot-title">Fitz Roy 2.2 · Plasma</span>
               </div>
               <div class="shot-canvas">
                 <img src="media/desktop-fitz-roy.png?v=20261209" alt="Escritorio de Core Linux con KDE Plasma" data-i18n-alt="a01"
@@ -194,7 +194,7 @@
             <div class="shot-frame">
               <div class="shot-chrome">
                 <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-                <span class="shot-title" data-i18n="k033">Escritorio · Plasma</span>
+                <span class="shot-title">Pampa 1.2 beta · Plasma</span>
               </div>
               <div class="shot-canvas">
                 <img src="media/pampa.png?v=20261222" alt="Escritorio de Core Linux «Pampa» con KDE Plasma" data-i18n-alt="a02"
@@ -268,9 +268,9 @@
     <section class="section" id="download">
       <div class="wrap">
         <div class="section-label" data-i18n="k035">04 · Descargas</div>
-        <h2 data-i18n="k036">Descarga Core Linux «Fitz Roy»</h2>
+        <h2 data-i18n="k036">Descarga Core Linux</h2>
         <p class="section-lead" data-i18n="k037">
-          Última ISO publicada. Después de bajarla, verifica el checksum y grábala en un USB.
+          Estable: Fitz Roy 2.2 · Beta: Pampa 1.2. Después de bajarla, verifica el checksum y grábala en un USB.
         </p>
 
         <div class="dl-grid">
@@ -297,8 +297,8 @@
           </div>
 
           <!-- Beta 1.2 «Pampa» -->
-          <div class="download-card">
-            <div class="download-badge">Beta</div>
+          <div class="download-card beta">
+            <div class="download-badge beta">Beta</div>
             <div class="download-info">
               <div class="download-name">coreos-1.2-x86_64.iso</div>
               <div class="download-meta" data-i18n="k110">Beta 1.2 «Pampa» · x86_64 · KDE Plasma · dracut</div>
@@ -318,6 +318,7 @@
                 Archivo SHA256
               </a>
             </div>
+            <p class="beta-note" data-i18n="k117">Versión de prueba: puede tener errores.</p>
           </div>
 
           <!-- Checksum aparte -->
@@ -365,6 +366,7 @@
               <p data-i18n="k050">Con <code>dd</code> (sustituye <code>sdX</code> por tu dispositivo):</p>
               <div class="code-block compact">
                 <code>sudo dd if=Core-desktop-2.2-x86_64.iso of=/dev/sdX bs=4M status=progress && sync</code>
+                <button class="copy-btn" type="button" aria-label="Copiar" data-i18n-aria-label="a03" data-i18n="k048">Copiar</button>
               </div>
               <p data-i18n="k115" style="margin-top: 0.85rem;">Beta 1.2 «Pampa»:</p>
               <div class="code-block compact">

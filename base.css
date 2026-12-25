@@ -779,6 +779,27 @@ figcaption {
   border-color: var(--border-strong);
 }
 
+/* Beta: ámbar para distinguirla de la versión recomendada */
+.download-card.beta {
+  border-color: rgb(224 175 104 / 0.32);
+  background: linear-gradient(135deg, rgb(224 175 104 / 0.07), var(--bg-card) 40%);
+}
+
+.download-card.beta:hover {
+  border-color: rgb(224 175 104 / 0.55);
+}
+
+.download-badge.beta {
+  background: #e0af68;
+}
+
+.beta-note {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.8rem;
+  color: #e0af68;
+}
+
 .download-badge {
   position: absolute;
   top: -0.55rem;
@@ -880,7 +901,7 @@ figcaption {
   font-family: var(--font-mono);
   font-size: 0.82rem;
   color: var(--accent);
-  overflow-x: auto;
+  overflow: hidden;
 }
 
 .code-block.compact {
@@ -889,7 +910,12 @@ figcaption {
   font-size: 0.75rem;
 }
 
-.code-block code { white-space: nowrap; }
+.code-block code {
+  min-width: 0;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
 
 .copy-btn {
   flex-shrink: 0;
