@@ -100,6 +100,7 @@ window.I18N_EN = {
   "k113": "Snapshots",
   "k114": "For the 1.2 «Pampa» beta (<code>coreos-1.2-x86_64.iso</code>):",
   "k115": "Beta 1.2 «Pampa»:",
+  "k118": "Preparing the 2027 releases",
   "k117": "Test version: it may have bugs.",
   "k116": "«Pampa» desktop of the 1.2 beta with panel and dock"
  },

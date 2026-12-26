@@ -1,6 +1,8 @@
 ---
 title: "Baixar o Core Linux"
 description: "ISO oficial, checksum e requisitos mínimos."
+banner:
+  content: "Preparando as versões para 2027."
 ---
 
 ## A ISO
@@ -9,8 +11,8 @@ Estável: Fitz Roy 2.2 · Beta: Pampa 1.2.
 
 | Arquivo | Download |
 | --- | --- |
-| `Core-desktop-2.2-x86_64.iso` | [ISO](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-desktop-2.2-x86_64.iso) · [SHA256](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/Core-desktop-2.2-x86_64.iso.sha256) |
-| `coreos-1.2-x86_64.iso` (Beta 1.2 «Pampa») | [ISO](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/coreos-1.2-x86_64.iso) · [SHA256](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/iso/coreos-1.2-x86_64.iso.sha256) |
+| `Core-desktop-2.2-x86_64.iso` | Por enquanto não há downloads disponíveis. |
+| `coreos-1.2-x86_64.iso` (Beta 1.2 «Pampa») | Por enquanto não há downloads disponíveis. |
 
 :::note[Beta 1.2 «Pampa»]
 Versão de teste que usa **dracut** em vez de mkinitcpio. A detecção de NVIDIA, o Limine e as ferramentas de snapshots funcionam como no Fitz Roy. Pode ter erros.

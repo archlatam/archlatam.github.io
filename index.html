@@ -14,9 +14,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="base.css?v=20261222b">
+  <link rel="stylesheet" href="base.css?v=20261225a">
 </head>
 <body>
+  <div class="announce" role="status">
+    <span class="announce-dot" aria-hidden="true"></span>
+    <span data-i18n="k118">Preparando las versiones para 2027</span>
+  </div>
   <header class="top-bar" id="bar">
     <div class="wrap">
       <a class="brand" href="#top" aria-label="ArchLatam">
@@ -49,7 +53,7 @@
         <div class="badges">
           <div class="badge">
             <span class="dot"></span>
-            Core 2.2 «Fitz Roy» · x86_64 ESTAMOS PREPARANDO LOS RELEASE PARA 2027
+            Core 2.2 «Fitz Roy» · x86_64
           </div>
         </div>
 
@@ -286,106 +290,10 @@
                 <span class="feat" data-i18n="k041">Drivers serie 580 y 470</span>
               </div>
             </div>
-            <div class="download-actions">
-              <a class="btn primary" href="#" target="_blank" rel="noopener" data-i18n="k006">
-                Descargar ISO
-              </a>
-              <a class="btn ghost" href="#" target="_blank" rel="noopener" data-i18n="k042">
-                Archivo SHA256
-              </a>
-            </div>
-          </div>
-
-          <!-- Beta 1.2 «Pampa» -->
-          <div class="download-card beta">
-            <div class="download-badge beta">Beta</div>
-            <div class="download-info">
-              <div class="download-name">coreos-1.2-x86_64.iso</div>
-              <div class="download-meta" data-i18n="k110">Beta 1.2 «Pampa» · x86_64 · KDE Plasma · dracut</div>
-              <div class="download-feats">
-                <span class="feat">Pampa</span>
-                <span class="feat">dracut</span>
-                <span class="feat" data-i18n="k111">GRUB y Limine</span>
-                <span class="feat" data-i18n="k112">Swapfile</span>
-                <span class="feat" data-i18n="k113">Snapshots</span>
-              </div>
-            </div>
-            <div class="download-actions">
-              <a class="btn primary" href="#" target="_blank" rel="noopener" data-i18n="k006">
-                Descargar ISO
-              </a>
-              <a class="btn ghost" href="#" target="_blank" rel="noopener" data-i18n="k042">
-                Archivo SHA256
-              </a>
             </div>
             <p class="beta-note" data-i18n="k117">Versión de prueba: puede tener errores.</p>
           </div>
 
-          <!-- Checksum aparte -->
-          <div class="download-card">
-            <div class="download-info">
-              <div class="download-name">Checksum SHA256 · Core 2.2</div>
-              <div class="download-meta" data-i18n="k043">Verifica que la ISO no esté corrupta ni alterada</div>
-            </div>
-            <div class="download-actions">
-              <a class="btn ghost" href="#" target="_blank" rel="noopener" data-i18n="k044">
-                Descargar .sha256
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Verificar -->
-        <div class="dl-steps">
-          <h3 class="dl-steps-title" data-i18n="k045">Verificar la descarga</h3>
-          <p class="dl-steps-lead" data-i18n="k046">
-            Guarda el archivo <code>.sha256</code> en la misma carpeta que la ISO y ejecuta:
-          </p>
-          <div class="code-block">
-            <code>sha256sum -c Core-desktop-2.2-x86_64.iso.sha256</code>
-            <button class="copy-btn" type="button" aria-label="Copiar" data-i18n-aria-label="a03" data-i18n="k048">Copiar</button>
-          </div>
-          <p class="dl-steps-note" data-i18n="k047">
-            Debe mostrar <code>OK</code>. Si falla, vuelve a descargar la ISO.
-          </p>
-          <p class="dl-steps-lead" style="margin-top: 1rem;" data-i18n="k114">
-            Para la beta 1.2 «Pampa» (<code>coreos-1.2-x86_64.iso</code>):
-          </p>
-          <div class="code-block">
-            <code>sha256sum -c coreos-1.2-x86_64.iso.sha256</code>
-            <button class="copy-btn" type="button" aria-label="Copiar" data-i18n-aria-label="a03" data-i18n="k048">Copiar</button>
-          </div>
-        </div>
-
-        <!-- Crear USB -->
-        <div class="dl-steps">
-          <h3 class="dl-steps-title" data-i18n="k049">Grabar en USB</h3>
-          <div class="use-grid">
-            <div class="use">
-              <h3>Linux</h3>
-              <p data-i18n="k050">Con <code>dd</code> (sustituye <code>sdX</code> por tu dispositivo):</p>
-              <div class="code-box">
-                <div class="code-row">
-                  <span class="code-label">Fitz Roy 2.2</span>
-                  <div class="code-line">
-                    <code>sudo dd if=Core-desktop-2.2-x86_64.iso of=/dev/sdX bs=4M status=progress &amp;&amp; sync</code>
-                    <button class="copy-btn" type="button" aria-label="Copiar" data-i18n-aria-label="a03" data-i18n="k048">Copiar</button>
-                  </div>
-                </div>
-                <div class="code-row">
-                  <span class="code-label">Pampa 1.2 (beta)</span>
-                  <div class="code-line">
-                    <code>sudo dd if=coreos-1.2-x86_64.iso of=/dev/sdX bs=4M status=progress &amp;&amp; sync</code>
-                    <button class="copy-btn" type="button" aria-label="Copiar" data-i18n-aria-label="a03" data-i18n="k048">Copiar</button>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="use">
-              <h3>Windows / macOS</h3>
-              <p data-i18n="k051">Usa <strong>Ventoy</strong>, <strong>Rufus</strong> o <strong>balenaEtcher</strong>. Elige la ISO y el USB, y graba.</p>
-            </div>
-          </div>
         </div>
 
         <!-- Requisitos -->
@@ -532,7 +440,7 @@
     </div>
   </footer>
 
-  <script src="i18n.js?v=20261222b"></script>
+  <script src="i18n.js?v=20261225a"></script>
   <script>
     document.querySelectorAll('.copy-btn').forEach((btn) => btn.addEventListener('click', async (e) => {
       const b = e.currentTarget;

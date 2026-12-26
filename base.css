@@ -1158,3 +1158,36 @@ figcaption {
 @media (max-width: 480px) {
   .lang-btn { height: 34px; min-width: 38px; padding: 0 0.6rem; }
 }
+
+/* Cartel superior de aviso */
+.announce {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.6rem 1rem;
+  background: linear-gradient(90deg, rgb(158 206 106 / 0.14), rgb(158 206 106 / 0.06));
+  border-bottom: 1px solid rgb(158 206 106 / 0.28);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: var(--accent);
+}
+
+.announce-dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: announce-pulse 2s ease-in-out infinite;
+}
+
+@keyframes announce-pulse {
+  50% { opacity: 0.35; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .announce-dot { animation: none; }
+}
