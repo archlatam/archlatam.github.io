@@ -7,9 +7,9 @@ description: "Todo lo necesario para descargar, instalar y usar Core Linux."
 
 Core es una ISO basada en Arch Linux preparada por la comunidad ArchLatam: instalador gráfico Calamares, escritorio KDE Plasma o GNOME, gestor de arranque GRUB o Limine, snapshots y detección automática de tarjetas NVIDIA.
 
-![Escritorio de Core Linux con KDE Plasma](/media/desktop-fitz-roy.png)
+![Escritorio de Core Linux con KDE Plasma](/media/iconps_kde.png)
 
-Versión actual: **Core 2.2 «Fitz Roy»**.
+Versión actual: **Core 2.3 «Fitz Roy»**.
 
 ## El camino más corto
 
@@ -24,7 +24,7 @@ Si el instalador se detiene con un error, en el **Escritorio** de la sesión liv
 
 1. No apagues el equipo todavía: copia el archivo `archlatam-install.log` a un USB o súbelo desde la sesión live.
 2. Abre un [issue en el repositorio de soporte](https://github.com/archlatam/support/issues/new/choose) y adjunta el archivo.
-3. Cuéntanos tu versión de Core (por ejemplo `2.2`), si usas UEFI o BIOS, el gestor de arranque elegido (Limine o GRUB) y tu hardware.
+3. Cuéntanos tu versión de Core (por ejemplo `2.3`), si usas UEFI o BIOS, el gestor de arranque elegido (Limine o GRUB) y tu hardware.
 
 :::caution[Revisa el log antes de publicarlo]
 Los issues son públicos. Abre el archivo y verifica que no incluya contraseñas, claves ni datos personales (consulta la [política de la comunidad](/wiki/policy/)).

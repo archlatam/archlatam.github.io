@@ -7,26 +7,18 @@ banner:
 
 ## A ISO
 
-Estável: Fitz Roy 2.2 · Beta: Pampa 1.2.
+Estável: Fitz Roy 2.3.
 
 | Arquivo | Download |
 | --- | --- |
-| `Core-desktop-2.2-x86_64.iso` | Por enquanto não há downloads disponíveis. |
-| `coreos-1.2-x86_64.iso` (Beta 1.2 «Pampa») | Por enquanto não há downloads disponíveis. |
-
-:::note[Beta 1.2 «Pampa»]
-Versão de teste que usa **dracut** em vez de mkinitcpio. A detecção de NVIDIA, o Limine e as ferramentas de snapshots funcionam como no Fitz Roy. Pode ter erros.
-:::
+| `Core-desktop-2.3-x86_64.iso` | Por enquanto não há downloads disponíveis. |
 
 ## Verificar o download
 
 Salve o arquivo `.sha256` na mesma pasta da ISO e execute:
 
 ```bash
-# Fitz Roy 2.2
-sha256sum -c Core-desktop-2.2-x86_64.iso.sha256
-# Beta 1.2 «Pampa»
-sha256sum -c coreos-1.2-x86_64.iso.sha256
+sha256sum -c Core-desktop-2.3-x86_64.iso.sha256
 ```
 
 Deve aparecer `OK`. Se falhar, baixe a ISO novamente.
@@ -36,10 +28,7 @@ Deve aparecer `OK`. Se falhar, baixe a ISO novamente.
 ### Linux
 
 ```bash
-# Fitz Roy 2.2
-sudo dd if=Core-desktop-2.2-x86_64.iso of=/dev/sdX bs=4M status=progress && sync
-# Beta 1.2 «Pampa»
-sudo dd if=coreos-1.2-x86_64.iso of=/dev/sdX bs=4M status=progress && sync
+sudo dd if=Core-desktop-2.3-x86_64.iso of=/dev/sdX bs=4M status=progress && sync
 ```
 
 :::caution[Cuidado]
