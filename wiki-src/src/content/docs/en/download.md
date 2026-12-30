@@ -1,8 +1,6 @@
 ---
 title: "Download Core Linux"
 description: "Official ISO, checksum and minimum requirements."
-banner:
-  content: "Preparing the 2027 releases."
 ---
 
 ## The ISO
@@ -11,7 +9,7 @@ Stable: Fitz Roy 2.3.
 
 | File | Download |
 | --- | --- |
-| `Core-desktop-2.3-x86_64.iso` | There are no downloads available for now. |
+| `Core-desktop-2.3-x86_64.iso` | [Download ISO](https://repo.sourcecorearch.dpdns.org/isos/Core-desktop-2.3-x86_64.iso) · [mirror](https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/isos/Core-desktop-2.3-x86_64.iso) · [SHA256](https://repo.sourcecorearch.dpdns.org/isos/Core-desktop-2.3-x86_64.iso.sha256) |
 
 ## Verify the download
 

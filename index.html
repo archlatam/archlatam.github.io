@@ -14,13 +14,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="base.css?v=20261230">
+  <link rel="stylesheet" href="base.css?v=20261230b">
 </head>
 <body>
-  <div class="announce" role="status">
-    <span class="announce-dot" aria-hidden="true"></span>
-    <span data-i18n="k118">Preparando las versiones para 2027</span>
-  </div>
   <header class="top-bar" id="bar">
     <div class="wrap">
       <a class="brand" href="#top" aria-label="ArchLatam">
@@ -346,8 +342,70 @@
                 <span class="feat" data-i18n="k041">Drivers serie 580 y 470</span>
               </div>
             </div>
+            <div class="download-actions">
+              <a class="btn primary" href="https://repo.sourcecorearch.dpdns.org/isos/Core-desktop-2.3-x86_64.iso" data-i18n="k006">
+                Descargar ISO
+              </a>
+              <a class="btn ghost" href="https://pub-04b3c5b42a064156917ed392b1f1d587.r2.dev/isos/Core-desktop-2.3-x86_64.iso" data-i18n="k210">
+                Enlace alternativo
+              </a>
+              <a class="btn ghost" href="https://repo.sourcecorearch.dpdns.org/isos/Core-desktop-2.3-x86_64.iso.sha256" data-i18n="k042">
+                Archivo SHA256
+              </a>
+            </div>
           </div>
 
+          <!-- Checksum aparte -->
+          <div class="download-card">
+            <div class="download-info">
+              <div class="download-name">Checksum SHA256 · Core 2.3</div>
+              <div class="download-meta" data-i18n="k043">Verifica que la ISO no esté corrupta ni alterada</div>
+            </div>
+            <div class="download-actions">
+              <a class="btn ghost" href="https://repo.sourcecorearch.dpdns.org/isos/Core-desktop-2.3-x86_64.iso.sha256" data-i18n="k044">
+                Descargar .sha256
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Verificar -->
+        <div class="dl-steps">
+          <h3 class="dl-steps-title" data-i18n="k045">Verificar la descarga</h3>
+          <p class="dl-steps-lead" data-i18n="k046">
+            Guarda el archivo <code>.sha256</code> en la misma carpeta que la ISO y ejecuta:
+          </p>
+          <div class="code-block">
+            <code>sha256sum -c Core-desktop-2.3-x86_64.iso.sha256</code>
+            <button class="copy-btn" type="button" aria-label="Copiar" data-i18n-aria-label="a03" data-i18n="k048">Copiar</button>
+          </div>
+          <p class="dl-steps-note" data-i18n="k047">
+            Debe mostrar <code>OK</code>. Si falla, vuelve a descargar la ISO.
+          </p>
+        </div>
+
+        <!-- Crear USB -->
+        <div class="dl-steps">
+          <h3 class="dl-steps-title" data-i18n="k049">Grabar en USB</h3>
+          <div class="use-grid">
+            <div class="use">
+              <h3>Linux</h3>
+              <p data-i18n="k050">Con <code>dd</code> (sustituye <code>sdX</code> por tu dispositivo):</p>
+              <div class="code-box">
+                <div class="code-row">
+                  <span class="code-label">Fitz Roy 2.3</span>
+                  <div class="code-line">
+                    <code>sudo dd if=Core-desktop-2.3-x86_64.iso of=/dev/sdX bs=4M status=progress &amp;&amp; sync</code>
+                    <button class="copy-btn" type="button" aria-label="Copiar" data-i18n-aria-label="a03" data-i18n="k048">Copiar</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="use">
+              <h3>Windows / macOS</h3>
+              <p data-i18n="k051">Usa <strong>Ventoy</strong>, <strong>Rufus</strong> o <strong>balenaEtcher</strong>. Elige la ISO y el USB, y graba.</p>
+            </div>
+          </div>
         </div>
 
         <!-- Requisitos -->
@@ -494,7 +552,7 @@
     </div>
   </footer>
 
-  <script src="i18n.js?v=20261230"></script>
+  <script src="i18n.js?v=20261230b"></script>
   <script>
     document.querySelectorAll('.copy-btn').forEach((btn) => btn.addEventListener('click', async (e) => {
       const b = e.currentTarget;

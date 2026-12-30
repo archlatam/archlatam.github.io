@@ -97,13 +97,13 @@ window.I18N_EN = {
   "k111": "GRUB and Limine",
   "k112": "Swapfile",
   "k113": "Snapshots",
-  "k118": "Preparing the 2027 releases",
   "k201": "Live session with the welcome app",
   "k202": "KDE Plasma desktop",
   "k203": "Calamares installer welcome screen",
   "k204": "Installation in progress",
   "k205": "Application menu",
-  "k206": "Snapshots with Btrfs Assistant"
+  "k206": "Snapshots with Btrfs Assistant",
+  "k210": "Alternative link"
  },
  "attr": {
   "a01": "Core Linux desktop with KDE Plasma",
