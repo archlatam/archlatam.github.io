@@ -110,8 +110,8 @@ window.I18N_EN = {
   "a03": "Copy",
   "a11": "Live session with the ArchLatam welcome window",
   "a12": "KDE Plasma desktop with a purple wallpaper and bottom panel",
-  "a13": "CoreOS Linux installer welcome screen",
-  "a14": "CoreOS Linux installer installing the system",
+  "a13": "Core Linux installer welcome screen",
+  "a14": "Core Linux installer installing the system",
   "a15": "KDE Plasma application menu open on System",
   "a16": "Btrfs Assistant asking for authentication"
  },
