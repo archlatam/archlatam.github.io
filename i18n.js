@@ -102,12 +102,24 @@ window.I18N_EN = {
   "k115": "Beta 1.2 «Pampa»:",
   "k118": "Preparing the 2027 releases",
   "k117": "Test version: it may have bugs.",
-  "k116": "«Pampa» desktop of the 1.2 beta with panel and dock"
+  "k116": "«Pampa» desktop of the 1.2 beta with panel and dock",
+  "k201": "Live session with the welcome app",
+  "k202": "KDE Plasma desktop",
+  "k203": "Calamares installer welcome screen",
+  "k204": "Installation in progress",
+  "k205": "Application menu",
+  "k206": "Snapshots with Btrfs Assistant"
  },
  "attr": {
   "a01": "Core Linux desktop with KDE Plasma",
   "a02": "Core Linux «Pampa» desktop with KDE Plasma",
-  "a03": "Copy"
+  "a03": "Copy",
+  "a11": "Live session with the ArchLatam welcome window",
+  "a12": "KDE Plasma desktop with a purple wallpaper and bottom panel",
+  "a13": "CoreOS Linux installer welcome screen",
+  "a14": "CoreOS Linux installer installing the system",
+  "a15": "KDE Plasma application menu open on System",
+  "a16": "Btrfs Assistant asking for authentication"
  },
  "meta": {
   "title": "ArchLatam — Core Linux based on Arch",

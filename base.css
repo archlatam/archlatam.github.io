@@ -600,7 +600,7 @@ a.badge:hover {
 
 .shot-canvas {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   background: #0e1018;
   overflow: hidden;
 }
